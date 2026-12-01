@@ -1,6 +1,6 @@
 # История версий Острова
 
-Изменения сгруппированы по версиям, а не по дням разработки. Windows и Android развиваются независимо.
+Изменения сгруппированы по платформам и версиям.
 
 [Скачать тестовые версии](https://github.com/just-trust-digital/Ostrov.Browser/releases).
 
@@ -273,3 +273,22 @@ Android 8.0 и новее. Поддерживаются сертификаты �
 
 Если GitHub недоступен: [последняя тестовая сборка Android в Облаке Mail.ru](https://cloud.mail.ru/public/K5cu/NVcQmY8dA/Latest/Android).
 
+## Linux
+
+### 0.7.30
+
+[Скачать пакеты](https://github.com/just-trust-digital/Ostrov.Browser/releases/tag/linux-v0.7.30).
+
+Первая предварительная версия Острова для Linux x86-64 с Wayland. Для подключения нужен свой профиль VLESS TCP с REALITY.
+
+Скачайте из этого выпуска оба файла `.flatpak` и `launch.sh` в одну папку. Выполните команды из этой папки.
+
+```bash
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install --user ./Ostrov-Linux-x86_64.flatpak
+flatpak install --user ./Ostrov-Network-Linux-x86_64.flatpak
+```
+
+Сохраните одну строку со своим адресом `vless://…` в файле `~/.config/ostrov/reality-link.txt` и задайте ему права `0600`. Чтобы открыть Остров, запустите `bash ./launch.sh`.
+
+Доступность сайтов зависит от выбранного профиля VLESS. Для проверки скачанных файлов используйте `sha256sum -c SHA256SUMS.txt`.
