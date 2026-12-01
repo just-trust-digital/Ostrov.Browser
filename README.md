@@ -11,14 +11,14 @@
 <!-- downloads:start -->
 <p>
 <a href="https://github.com/just-trust-digital/Ostrov.Browser/releases/download/v0.7.30/Ostrov-Setup-0.7.30.exe"><img src="assets/download-windows.svg" alt="Скачать для Windows" width="280" height="80"></a>
-<a href="https://github.com/just-trust-digital/Ostrov.Browser/releases/download/android-v0.8.0-dev10/Ostrov-Android-0.8.0-dev10-pilot.apk"><img src="assets/download-android.svg" alt="Скачать для Android" width="280" height="80"></a>
+<a href="https://github.com/just-trust-digital/Ostrov.Browser/releases/download/android-v0.8.0-dev13/Ostrov-Android-0.8.0-dev13-pilot.apk"><img src="assets/download-android.svg" alt="Скачать для Android" width="280" height="80"></a>
 </p>
 <!-- downloads:end -->
 
 | Устройство | Версия | Изменения |
 |---|---|---|
 | Windows 10/11, x64 | 0.7.30 | [Что изменилось](https://github.com/just-trust-digital/Ostrov.Browser/releases/tag/v0.7.30) |
-| Android 8.0 и новее | 0.8.0-dev10 | [Что изменилось](https://github.com/just-trust-digital/Ostrov.Browser/releases/tag/android-v0.8.0-dev10) |
+| Android 8.0 и новее | 0.8.0-dev13 | [Что изменилось](https://github.com/just-trust-digital/Ostrov.Browser/releases/tag/android-v0.8.0-dev13) |
 | Linux x86-64 с Wayland | 0.7.30 | [Скачать и установить](https://github.com/just-trust-digital/Ostrov.Browser/releases/tag/linux-v0.7.30) |
 
 Это предварительные версии. Возможны ошибки; проверку приватности Android ещё не завершили.
@@ -40,7 +40,7 @@
 
 ### Android
 
-Скачайте APK и разрешите установку из выбранного источника. Обновите Android System WebView. Пакет подписан тестовым ключом, поддерживает сертификаты НУЦ. Это экспериментальная версия; совместимость с отдельными сайтами требует проверки. Камера и микрофон работают с запросом разрешения; расширения, прокси и автозаполнение паролей пока недоступны.
+Скачайте APK и разрешите установку из выбранного источника. Обновите Android System WebView. Пакет подписан тестовым ключом, поддерживает сертификаты НУЦ. Это экспериментальная версия; совместимость с отдельными сайтами требует проверки. Камера и микрофон работают с запросом разрешения; расширения и автозаполнение паролей пока недоступны.
 
 ### Linux
 
